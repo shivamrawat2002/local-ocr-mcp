@@ -1,0 +1,29 @@
+# Ignore sensitive document images
+samples/*.jpg
+samples/*.jpeg
+samples/*.png
+samples/*.bmp
+samples/*.tiff
+samples/*.webp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
